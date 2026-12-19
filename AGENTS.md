@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Use invisible anonymous Cloud sessions and owner-scoped RLS for personal settings, reviews, uploads and attempts; this keeps the no-login experience without making personal data public.
+- Read the source book through page images, save extracted rules as unapproved, and generate only from reviewed rules with a supported deterministic template; this prioritizes documented methods and arithmetic correctness.
+- Persist generated attempts before showing a quiz and score them against the stored questions on the server; this supports resume and consistent review.
